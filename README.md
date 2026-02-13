@@ -54,4 +54,4 @@ The project includes visualizations such as:
 
 ## 📝 Author
 
-Arjun
+Prashant Chhetry 
